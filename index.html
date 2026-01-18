@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuggets-TNL.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f0e6;
+            color: #333;
+        }
+
+        header {
+            background-color: #d8c3a5;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #c1a57b;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 35px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background-color: #c1a57b;
+            color: white;
+            border: none;
+            padding: 14px 22px;
+            cursor: pointer;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #a88d66;
+        }
+
+        footer {
+            background-color: #d8c3a5;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nuggets-TNL.com</h1>
+    <p>Virtual Trucking Company</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#join">Join</a>
+</nav>
+
+<section id="home">
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>
+            Welcome to Nuggets Transport & Logistics.
+            We are a professional and friendly VTC focused on realism,
+            convoys, and having fun together.
+        </p>
+        <button onclick="welcome()">Test Button</button>
+        <p id="message"></p>
+    </div>
+</section>
+
+<section id="about">
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            We operate in ETS2 & ATS with regular convoys,
+            an active Discord, and dedicated drivers.
+        </p>
+    </div>
+</section>
+
+<section id="join">
+    <div class="card">
+        <h2>Join Nuggets TNL</h2>
+        <p>
+            Want to drive with us?
+            Click below to join our Discord and apply.
+        </p>
+        <button onclick="apply()">Apply Now</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Nuggets-TNL.com</p>
+</footer>
+
+<script>
+    function welcome() {
+        document.getElementById("message").innerText =
+            "Website is working perfectly 🚛";
+    }
+
+    function apply() {
+        window.location.href = "https://discord.gg/6CtrUZ8tsQ";
+    }
+</script>
+
+</body>
+</html>
